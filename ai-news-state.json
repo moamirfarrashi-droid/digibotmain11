@@ -255,6 +255,12 @@
         "message_id": 1441
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-11-29-s1",
+      "url": "https://hooshio.com/from-lawsuits-to-licensing-media-companies-will-strike-deals-with-ai-labs/",
+      "title": "از شکایت قضایی تا توافق بر سر لایسنس؛ شرکت‌های مدیا با آزمایشگاه‌های هوش مصنوعی به توافق خواهند رسید",
+      "source": "هوشیو",
+      "attempted_at": "2026-11-29T12:46:07.953878+03:30"
+    }
   }
 }
