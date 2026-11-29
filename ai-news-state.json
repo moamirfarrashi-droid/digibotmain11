@@ -253,14 +253,16 @@
         "source": "هوشیو",
         "attempted_at": "2026-11-28T15:57:18.157328+03:30",
         "message_id": 1441
+      },
+      {
+        "key": "2026-11-29-s1",
+        "url": "https://hooshio.com/from-lawsuits-to-licensing-media-companies-will-strike-deals-with-ai-labs/",
+        "title": "از شکایت قضایی تا توافق بر سر لایسنس؛ شرکت‌های مدیا با آزمایشگاه‌های هوش مصنوعی به توافق خواهند رسید",
+        "source": "هوشیو",
+        "attempted_at": "2026-11-29T12:46:07.953878+03:30",
+        "message_id": 1443
       }
     ],
-    "pending": {
-      "key": "2026-11-29-s1",
-      "url": "https://hooshio.com/from-lawsuits-to-licensing-media-companies-will-strike-deals-with-ai-labs/",
-      "title": "از شکایت قضایی تا توافق بر سر لایسنس؛ شرکت‌های مدیا با آزمایشگاه‌های هوش مصنوعی به توافق خواهند رسید",
-      "source": "هوشیو",
-      "attempted_at": "2026-11-29T12:46:07.953878+03:30"
-    }
+    "pending": null
   }
 }
