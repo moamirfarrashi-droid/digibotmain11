@@ -271,6 +271,12 @@
         "message_id": 1444
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-02-s2",
+      "url": "https://digiato.com/iran-technology-news/president-ai-in-executive-management",
+      "title": "رئیس جمهور: استانداران و فرمانداران با هوش مصنوعی آشنا شوند",
+      "source": "دیجیاتو فناوری",
+      "attempted_at": "2026-12-02T14:32:29.421588+03:30"
+    }
   }
 }
