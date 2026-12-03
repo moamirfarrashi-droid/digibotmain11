@@ -287,6 +287,12 @@
         "message_id": 1450
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-03-s2",
+      "url": "https://digiato.com/artificial-intelligence/gemini-offline-mode-auto-skills-chat-bubbles",
+      "title": "گوگل روی قابلیت دسترسی آفلاین به چت‌های جمینای کار می‌کند",
+      "source": "دیجیاتو AI",
+      "attempted_at": "2026-12-03T18:41:01.715252+03:30"
+    }
   }
 }
