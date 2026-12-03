@@ -279,6 +279,12 @@
         "message_id": 1448
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-03-s1",
+      "url": "https://digiato.com/security/tech-giants-urge-post-quantum-cryptography-migration",
+      "title": "از OpenAI تا گوگل و اپل؛ غول‌های فناوری خواستار مهاجرت فوری به رمزنگاری پساکوانتومی شدند",
+      "source": "دیجیاتو فناوری",
+      "attempted_at": "2026-12-03T11:35:06.799380+03:30"
+    }
   }
 }
