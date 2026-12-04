@@ -293,14 +293,16 @@
         "source": "دیجیاتو AI",
         "attempted_at": "2026-12-03T18:41:01.715252+03:30",
         "message_id": 1451
+      },
+      {
+        "key": "2026-12-04-s1",
+        "url": "https://www.zoomit.ir/ai-articles/472361-ai-cyberattacks-liability-debate-next/",
+        "title": "هوش مصنوعی به سلاح هکرها تبدیل شده است؛ آیا سازندگان آن مسئول‌اند؟",
+        "source": "زومیت",
+        "attempted_at": "2026-12-04T17:22:15.300439+03:30",
+        "message_id": 1454
       }
     ],
-    "pending": {
-      "key": "2026-12-04-s1",
-      "url": "https://www.zoomit.ir/ai-articles/472361-ai-cyberattacks-liability-debate-next/",
-      "title": "هوش مصنوعی به سلاح هکرها تبدیل شده است؛ آیا سازندگان آن مسئول‌اند؟",
-      "source": "زومیت",
-      "attempted_at": "2026-12-04T17:22:15.300439+03:30"
-    }
+    "pending": null
   }
 }
