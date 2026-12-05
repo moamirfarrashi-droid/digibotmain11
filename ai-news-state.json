@@ -309,14 +309,16 @@
         "source": "زومیت",
         "attempted_at": "2026-12-04T17:22:23.137511+03:30",
         "message_id": 1455
+      },
+      {
+        "key": "2026-12-05-s1",
+        "url": "https://hooshio.com/the-world-muststop-ai-from-empowering-bioterrorists/",
+        "title": "جهان باید مانع از تقویت بیوتروریسم توسط هوش مصنوعی شود",
+        "source": "هوشیو",
+        "attempted_at": "2026-12-05T15:18:28.737999+03:30",
+        "message_id": 1458
       }
     ],
-    "pending": {
-      "key": "2026-12-05-s1",
-      "url": "https://hooshio.com/the-world-muststop-ai-from-empowering-bioterrorists/",
-      "title": "جهان باید مانع از تقویت بیوتروریسم توسط هوش مصنوعی شود",
-      "source": "هوشیو",
-      "attempted_at": "2026-12-05T15:18:28.737999+03:30"
-    }
+    "pending": null
   }
 }
