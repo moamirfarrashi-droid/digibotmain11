@@ -311,6 +311,12 @@
         "message_id": 1455
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-05-s1",
+      "url": "https://hooshio.com/the-world-muststop-ai-from-empowering-bioterrorists/",
+      "title": "جهان باید مانع از تقویت بیوتروریسم توسط هوش مصنوعی شود",
+      "source": "هوشیو",
+      "attempted_at": "2026-12-05T15:18:28.737999+03:30"
+    }
   }
 }
