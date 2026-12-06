@@ -319,6 +319,12 @@
         "message_id": 1458
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-06-s1",
+      "url": "https://www.zoomit.ir/report/472530-iran-ai-market-infrastructure-report/",
+      "title": "گزارش مرکز پژوهش‌های مجلس از هوش مصنوعی ایران؛ ظرفیت علمی بالا، بازار کوچک و زیرساخت ناکافی",
+      "source": "زومیت",
+      "attempted_at": "2026-12-06T12:21:38.161236+03:30"
+    }
   }
 }
