@@ -325,14 +325,16 @@
         "source": "زومیت",
         "attempted_at": "2026-12-06T12:21:38.161236+03:30",
         "message_id": 1461
+      },
+      {
+        "key": "2026-12-09-s1",
+        "url": "https://hooshio.com/adapting-for-ais-reasoning-era/",
+        "title": "سازگاری با عصر استدلال در هوش مصنوعی",
+        "source": "هوشیو",
+        "attempted_at": "2026-12-09T17:48:25.563341+03:30",
+        "message_id": 1466
       }
     ],
-    "pending": {
-      "key": "2026-12-09-s1",
-      "url": "https://hooshio.com/adapting-for-ais-reasoning-era/",
-      "title": "سازگاری با عصر استدلال در هوش مصنوعی",
-      "source": "هوشیو",
-      "attempted_at": "2026-12-09T17:48:25.563341+03:30"
-    }
+    "pending": null
   }
 }
