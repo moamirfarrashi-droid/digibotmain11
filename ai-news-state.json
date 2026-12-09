@@ -333,14 +333,16 @@
         "source": "هوشیو",
         "attempted_at": "2026-12-09T17:48:25.563341+03:30",
         "message_id": 1466
+      },
+      {
+        "key": "2026-12-09-s2",
+        "url": "https://hooshio.com/robots-will-have-a-staggering-economic-impact/",
+        "title": "در عصر هوش مصنوعی، ربات‌ها تأثیری شگفت‌انگیز بر اقتصاد خواهند گذاشت",
+        "source": "هوشیو",
+        "attempted_at": "2026-12-09T17:48:34.936873+03:30",
+        "message_id": 1467
       }
     ],
-    "pending": {
-      "key": "2026-12-09-s2",
-      "url": "https://hooshio.com/robots-will-have-a-staggering-economic-impact/",
-      "title": "در عصر هوش مصنوعی، ربات‌ها تأثیری شگفت‌انگیز بر اقتصاد خواهند گذاشت",
-      "source": "هوشیو",
-      "attempted_at": "2026-12-09T17:48:34.936873+03:30"
-    }
+    "pending": null
   }
 }
