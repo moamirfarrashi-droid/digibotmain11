@@ -327,6 +327,12 @@
         "message_id": 1461
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-09-s1",
+      "url": "https://hooshio.com/adapting-for-ais-reasoning-era/",
+      "title": "سازگاری با عصر استدلال در هوش مصنوعی",
+      "source": "هوشیو",
+      "attempted_at": "2026-12-09T17:48:25.563341+03:30"
+    }
   }
 }
