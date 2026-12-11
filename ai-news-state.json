@@ -349,14 +349,16 @@
         "source": "زومیت",
         "attempted_at": "2026-12-11T09:30:31.376172+03:30",
         "message_id": 1468
+      },
+      {
+        "key": "2026-12-11-s1",
+        "url": "https://hooshio.com/scientific-american-talking-chatbots/",
+        "title": "چت‌بات‌های سخنگو",
+        "source": "هوشیو",
+        "attempted_at": "2026-12-11T14:09:56.006936+03:30",
+        "message_id": 1469
       }
     ],
-    "pending": {
-      "key": "2026-12-11-s1",
-      "url": "https://hooshio.com/scientific-american-talking-chatbots/",
-      "title": "چت‌بات‌های سخنگو",
-      "source": "هوشیو",
-      "attempted_at": "2026-12-11T14:09:56.006936+03:30"
-    }
+    "pending": null
   }
 }
