@@ -351,6 +351,12 @@
         "message_id": 1468
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-11-s1",
+      "url": "https://hooshio.com/scientific-american-talking-chatbots/",
+      "title": "چت‌بات‌های سخنگو",
+      "source": "هوشیو",
+      "attempted_at": "2026-12-11T14:09:56.006936+03:30"
+    }
   }
 }
