@@ -341,14 +341,16 @@
         "source": "هوشیو",
         "attempted_at": "2026-12-09T17:48:34.936873+03:30",
         "message_id": 1467
+      },
+      {
+        "key": "2026-12-11-s2",
+        "url": "https://www.zoomit.ir/security/472873-cloudflare-emergency-waf-code-injection-update/",
+        "title": "کلادفلر برای مقابله با حملات تزریق کد، یک آپدیت فوری منتشر کرد",
+        "source": "زومیت",
+        "attempted_at": "2026-12-11T09:30:31.376172+03:30",
+        "message_id": 1468
       }
     ],
-    "pending": {
-      "key": "2026-12-11-s2",
-      "url": "https://www.zoomit.ir/security/472873-cloudflare-emergency-waf-code-injection-update/",
-      "title": "کلادفلر برای مقابله با حملات تزریق کد، یک آپدیت فوری منتشر کرد",
-      "source": "زومیت",
-      "attempted_at": "2026-12-11T09:30:31.376172+03:30"
-    }
+    "pending": null
   }
 }
