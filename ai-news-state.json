@@ -357,14 +357,16 @@
         "source": "هوشیو",
         "attempted_at": "2026-12-11T14:09:56.006936+03:30",
         "message_id": 1469
+      },
+      {
+        "key": "2026-12-12-s2",
+        "url": "https://www.zoomit.ir/ai-articles/472944-gpt-6-3-astra-code-arena-webdev-leaderboard/",
+        "title": "هوش مصنوعی پرقدرت GPT-6.3 Astra در زمینه برنامه‌نویسی وب به صدر جدول تکیه زد",
+        "source": "زومیت",
+        "attempted_at": "2026-12-12T09:29:29.673526+03:30",
+        "message_id": 1470
       }
     ],
-    "pending": {
-      "key": "2026-12-12-s2",
-      "url": "https://www.zoomit.ir/ai-articles/472944-gpt-6-3-astra-code-arena-webdev-leaderboard/",
-      "title": "هوش مصنوعی پرقدرت GPT-6.3 Astra در زمینه برنامه‌نویسی وب به صدر جدول تکیه زد",
-      "source": "زومیت",
-      "attempted_at": "2026-12-12T09:29:29.673526+03:30"
-    }
+    "pending": null
   }
 }
