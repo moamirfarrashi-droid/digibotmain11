@@ -365,14 +365,16 @@
         "source": "زومیت",
         "attempted_at": "2026-12-12T09:29:29.673526+03:30",
         "message_id": 1470
+      },
+      {
+        "key": "2026-12-13-s2",
+        "url": "https://hooshio.com/%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af-%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c-%d8%af%d8%b1-%d9%81%d9%86%d8%a7%d9%88%d8%b1%db%8c-%d8%a7%d8%b7%d9%84%d8%a7%d8%b9%d8%a7%d8%aa/",
+        "title": "کاربرد هوش مصنوعی در فناوری اطلاعات",
+        "source": "هوشیو",
+        "attempted_at": "2026-12-13T08:15:25.088590+03:30",
+        "message_id": 1472
       }
     ],
-    "pending": {
-      "key": "2026-12-13-s2",
-      "url": "https://hooshio.com/%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af-%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c-%d8%af%d8%b1-%d9%81%d9%86%d8%a7%d9%88%d8%b1%db%8c-%d8%a7%d8%b7%d9%84%d8%a7%d8%b9%d8%a7%d8%aa/",
-      "title": "کاربرد هوش مصنوعی در فناوری اطلاعات",
-      "source": "هوشیو",
-      "attempted_at": "2026-12-13T08:15:25.088590+03:30"
-    }
+    "pending": null
   }
 }
