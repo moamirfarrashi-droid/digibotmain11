@@ -375,6 +375,12 @@
         "message_id": 1472
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-13-s1",
+      "url": "https://digiato.com/artificial-intelligence/google-gemini-solves-20-year-old-math-conjecture",
+      "title": "گوگل با هوش مصنوعی جمینای یک مسئله ریاضی ۲۰ ساله را حل کرد",
+      "source": "دیجیاتو AI",
+      "attempted_at": "2026-12-13T11:24:00.350814+03:30"
+    }
   }
 }
