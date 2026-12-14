@@ -389,14 +389,16 @@
         "source": "زومیت",
         "attempted_at": "2026-12-14T07:23:57.071486+03:30",
         "message_id": 1474
+      },
+      {
+        "key": "2026-12-14-s1",
+        "url": "https://digiato.com/artificial-intelligence/terence-tao-ai-human-intelligence",
+        "title": "نابغه مشهور ریاضی: با هوش مصنوعی، انسان در حوزه فکری نیز دیگر مرکز جهان نیست",
+        "source": "دیجیاتو AI",
+        "attempted_at": "2026-12-14T14:21:59.338996+03:30",
+        "message_id": 1475
       }
     ],
-    "pending": {
-      "key": "2026-12-14-s1",
-      "url": "https://digiato.com/artificial-intelligence/terence-tao-ai-human-intelligence",
-      "title": "نابغه مشهور ریاضی: با هوش مصنوعی، انسان در حوزه فکری نیز دیگر مرکز جهان نیست",
-      "source": "دیجیاتو AI",
-      "attempted_at": "2026-12-14T14:21:59.338996+03:30"
-    }
+    "pending": null
   }
 }
