@@ -383,6 +383,12 @@
         "message_id": 1473
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-14-s2",
+      "url": "https://www.zoomit.ir/ai-articles/473000-google-suspends-mercor-ai-work/",
+      "title": "جنجال بر سر داده‌های آموزشی هوش مصنوعی؛ گوگل همکاری با مرکور را تعلیق کرد",
+      "source": "زومیت",
+      "attempted_at": "2026-12-14T07:23:57.071486+03:30"
+    }
   }
 }
