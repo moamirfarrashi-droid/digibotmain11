@@ -397,14 +397,16 @@
         "source": "دیجیاتو AI",
         "attempted_at": "2026-12-14T14:21:59.338996+03:30",
         "message_id": 1475
+      },
+      {
+        "key": "2026-12-15-s1",
+        "url": "https://www.zoomit.ir/ai-articles/473156-kling-4-5-higgsfield-pricing/",
+        "title": "تولید ویدیو با قیمت بسیار پایین؛ هوش مصنوعی Kling 4.5 وارد فاز پیش‌نمایش شد",
+        "source": "زومیت",
+        "attempted_at": "2026-12-15T11:34:06.587575+03:30",
+        "message_id": 1480
       }
     ],
-    "pending": {
-      "key": "2026-12-15-s1",
-      "url": "https://www.zoomit.ir/ai-articles/473156-kling-4-5-higgsfield-pricing/",
-      "title": "تولید ویدیو با قیمت بسیار پایین؛ هوش مصنوعی Kling 4.5 وارد فاز پیش‌نمایش شد",
-      "source": "زومیت",
-      "attempted_at": "2026-12-15T11:34:06.587575+03:30"
-    }
+    "pending": null
   }
 }
