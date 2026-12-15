@@ -407,6 +407,12 @@
         "message_id": 1480
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-15-s2",
+      "url": "https://digiato.com/artificial-intelligence/mit-physicist-amodei-ai-risk",
+      "title": "استاد MIT: برآوردهای محتاطانه داریو آمودی از خطرات هوش مصنوعی، بازتاب توصیه وکلاست نه واقعیت",
+      "source": "دیجیاتو AI",
+      "attempted_at": "2026-12-15T13:42:56.917550+03:30"
+    }
   }
 }
