@@ -421,14 +421,16 @@
         "source": "دیجیاتو فناوری",
         "attempted_at": "2026-12-16T09:31:41.968612+03:30",
         "message_id": 1483
+      },
+      {
+        "key": "2026-12-16-s1",
+        "url": "https://digiato.com/artificial-intelligence/eu-ban-ai-firing-workers-right-disconnect",
+        "title": "اتحادیه اروپا: شرکت‌ها نباید از هوش مصنوعی برای اخراج کارکنان استفاده کنند",
+        "source": "دیجیاتو AI",
+        "attempted_at": "2026-12-16T18:21:58.066993+03:30",
+        "message_id": 1486
       }
     ],
-    "pending": {
-      "key": "2026-12-16-s1",
-      "url": "https://digiato.com/artificial-intelligence/eu-ban-ai-firing-workers-right-disconnect",
-      "title": "اتحادیه اروپا: شرکت‌ها نباید از هوش مصنوعی برای اخراج کارکنان استفاده کنند",
-      "source": "دیجیاتو AI",
-      "attempted_at": "2026-12-16T18:21:58.066993+03:30"
-    }
+    "pending": null
   }
 }
