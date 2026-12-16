@@ -415,6 +415,12 @@
         "message_id": 1481
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-16-s2",
+      "url": "https://digiato.com/artificial-intelligence/ai-detects-500-suspicious-scientific-papers-nobel-winner",
+      "title": "هوش مصنوعی در صدها مقاله علمی داده جعلی کشف کرد؛ پژوهش برنده نوبل هم زیر سؤال رفت",
+      "source": "دیجیاتو فناوری",
+      "attempted_at": "2026-12-16T09:31:41.968612+03:30"
+    }
   }
 }
