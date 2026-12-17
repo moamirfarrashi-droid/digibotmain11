@@ -437,14 +437,16 @@
         "source": "زومیت",
         "attempted_at": "2026-12-17T12:21:32.053472+03:30",
         "message_id": 1489
+      },
+      {
+        "key": "2026-12-17-s2",
+        "url": "https://digiato.com/artificial-intelligence/anthropic-arm-mhs-ai-robot-control",
+        "title": "آنتروپیک و آرم استاندارد مشترکی برای کنترل ربات‌های صنعتی با هوش مصنوعی توسعه می‌دهند",
+        "source": "دیجیاتو AI",
+        "attempted_at": "2026-12-17T18:57:06.865750+03:30",
+        "message_id": 1490
       }
     ],
-    "pending": {
-      "key": "2026-12-17-s2",
-      "url": "https://digiato.com/artificial-intelligence/anthropic-arm-mhs-ai-robot-control",
-      "title": "آنتروپیک و آرم استاندارد مشترکی برای کنترل ربات‌های صنعتی با هوش مصنوعی توسعه می‌دهند",
-      "source": "دیجیاتو AI",
-      "attempted_at": "2026-12-17T18:57:06.865750+03:30"
-    }
+    "pending": null
   }
 }
