@@ -447,6 +447,12 @@
         "message_id": 1490
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-18-s1",
+      "url": "https://digiato.com/artificial-intelligence/grok-sued-over-alleged-suicide-instructions-provided-to-a-user",
+      "title": "شکایت از شرکت ایلان ماسک؛ گراک روش‌های خودکشی را به مردی بدهکار آموزش داد",
+      "source": "دیجیاتو AI",
+      "attempted_at": "2026-12-18T12:00:31.646994+03:30"
+    }
   }
 }
