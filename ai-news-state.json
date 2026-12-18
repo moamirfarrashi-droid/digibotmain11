@@ -455,6 +455,12 @@
         "message_id": 1494
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-18-s2",
+      "url": "https://www.zoomit.ir/ai-articles/473401-anthropic-claude-conjectures-biology-discoveries/",
+      "title": "هوش مصنوعی کلاد به «ده‌ها هزار» کشف احتمالی درباره اسرار حیات دست یافت",
+      "source": "زومیت",
+      "attempted_at": "2026-12-18T18:45:36.747435+03:30"
+    }
   }
 }
