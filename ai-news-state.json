@@ -463,6 +463,12 @@
         "message_id": 1497
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-19-s1",
+      "url": "https://www.zoomit.ir/iran-news/473437-ai-operator-license-review-iran/",
+      "title": "عضو معاونت علمی: اعتراض بخش خصوصی به مجوز اپراتور هوش مصنوعی وارد است؛ دستور بررسی مجدد صادر شده",
+      "source": "زومیت",
+      "attempted_at": "2026-12-19T11:16:35.705457+03:30"
+    }
   }
 }
