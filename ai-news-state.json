@@ -471,6 +471,12 @@
         "message_id": 1498
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-19-s2",
+      "url": "https://digiato.com/artificial-intelligence/ai-firms-revenue-from-large-language-models",
+      "title": "آنتروپیک بالاتر از OpenAI نزدیک به نیمی از درآمد بازار هوش مصنوعی را تصاحب کرد",
+      "source": "دیجیاتو AI",
+      "attempted_at": "2026-12-19T17:07:56.631928+03:30"
+    }
   }
 }
