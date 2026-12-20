@@ -479,6 +479,12 @@
         "message_id": 1499
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-20-s1",
+      "url": "https://digiato.com/security/signal-ai-agents-privacy-risk",
+      "title": "رئیس سیگنال: ایجنت‌های هوش مصنوعی در دو سال آینده حریم خصوصی پیام‌رسان‌ها را تهدید می‌کنند",
+      "source": "دیجیاتو فناوری",
+      "attempted_at": "2026-12-20T11:51:59.190585+03:30"
+    }
   }
 }
