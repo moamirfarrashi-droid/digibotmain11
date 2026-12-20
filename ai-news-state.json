@@ -485,14 +485,16 @@
         "source": "دیجیاتو فناوری",
         "attempted_at": "2026-12-20T11:51:59.190585+03:30",
         "message_id": 1503
+      },
+      {
+        "key": "2026-12-20-s2",
+        "url": "https://digiato.com/artificial-intelligence/teens-educational-ai-chatbots-cognitive-performance",
+        "title": "مطالعه جدید: نوجوانانی که از چت‌بات‌های آموزشی استفاده می‌کنند، عملکرد شناختی ضعیف‌تری دارند",
+        "source": "دیجیاتو AI",
+        "attempted_at": "2026-12-20T18:10:50.736424+03:30",
+        "message_id": 1504
       }
     ],
-    "pending": {
-      "key": "2026-12-20-s2",
-      "url": "https://digiato.com/artificial-intelligence/teens-educational-ai-chatbots-cognitive-performance",
-      "title": "مطالعه جدید: نوجوانانی که از چت‌بات‌های آموزشی استفاده می‌کنند، عملکرد شناختی ضعیف‌تری دارند",
-      "source": "دیجیاتو AI",
-      "attempted_at": "2026-12-20T18:10:50.736424+03:30"
-    }
+    "pending": null
   }
 }
