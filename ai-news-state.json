@@ -493,14 +493,16 @@
         "source": "دیجیاتو AI",
         "attempted_at": "2026-12-20T18:10:50.736424+03:30",
         "message_id": 1504
+      },
+      {
+        "key": "2026-12-21-s1",
+        "url": "https://digiato.com/security/microsoft-nadella-ai-cybersecurity-attackers",
+        "title": "مدیرعامل مایکروسافت: هوش مصنوعی درحال تغییر موازنه قدرت به نفع حملات سایبری است",
+        "source": "دیجیاتو فناوری",
+        "attempted_at": "2026-12-21T10:26:51.927416+03:30",
+        "message_id": 1506
       }
     ],
-    "pending": {
-      "key": "2026-12-21-s1",
-      "url": "https://digiato.com/security/microsoft-nadella-ai-cybersecurity-attackers",
-      "title": "مدیرعامل مایکروسافت: هوش مصنوعی درحال تغییر موازنه قدرت به نفع حملات سایبری است",
-      "source": "دیجیاتو فناوری",
-      "attempted_at": "2026-12-21T10:26:51.927416+03:30"
-    }
+    "pending": null
   }
 }
