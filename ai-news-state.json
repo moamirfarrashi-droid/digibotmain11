@@ -501,14 +501,16 @@
         "source": "دیجیاتو فناوری",
         "attempted_at": "2026-12-21T10:26:51.927416+03:30",
         "message_id": 1506
+      },
+      {
+        "key": "2026-12-22-s1",
+        "url": "https://digiato.com/finance-investment/sam-altman-napa-valley-compound-doomsday-ai-regulation",
+        "title": "جنجال بر سر پناهگاه آخرالزمانی سم آلتمن؛ نماینده کنگره خواستار تشدید قوانین هوش مصنوعی شد",
+        "source": "دیجیاتو فناوری",
+        "attempted_at": "2026-12-22T14:29:43.947832+03:30",
+        "message_id": 1507
       }
     ],
-    "pending": {
-      "key": "2026-12-22-s1",
-      "url": "https://digiato.com/finance-investment/sam-altman-napa-valley-compound-doomsday-ai-regulation",
-      "title": "جنجال بر سر پناهگاه آخرالزمانی سم آلتمن؛ نماینده کنگره خواستار تشدید قوانین هوش مصنوعی شد",
-      "source": "دیجیاتو فناوری",
-      "attempted_at": "2026-12-22T14:29:43.947832+03:30"
-    }
+    "pending": null
   }
 }
