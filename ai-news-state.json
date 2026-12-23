@@ -511,6 +511,12 @@
         "message_id": 1507
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-23-s1",
+      "url": "https://digiato.com/artificial-intelligence/10000-malicious-ai-agent-skills-windows-vercel",
+      "title": "۱۰ هزار مهارت مخرب هوش مصنوعی با هدف سرقت اطلاعات کاربران ویندوز کشف شد",
+      "source": "دیجیاتو AI",
+      "attempted_at": "2026-12-23T12:58:47.364290+03:30"
+    }
   }
 }
