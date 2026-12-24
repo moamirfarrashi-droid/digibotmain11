@@ -517,14 +517,16 @@
         "source": "دیجیاتو AI",
         "attempted_at": "2026-12-23T12:58:47.364290+03:30",
         "message_id": 1508
+      },
+      {
+        "key": "2026-12-24-s1",
+        "url": "https://digiato.com/artificial-intelligence/openai-chatgpt-codex-sound-generation",
+        "title": "قابلیت جدید ChatGPT: با دستور متنی موسیقی و افکت صوتی بسازید [تماشا کنید]",
+        "source": "دیجیاتو AI",
+        "attempted_at": "2026-12-24T11:32:20.449614+03:30",
+        "message_id": 1510
       }
     ],
-    "pending": {
-      "key": "2026-12-24-s1",
-      "url": "https://digiato.com/artificial-intelligence/openai-chatgpt-codex-sound-generation",
-      "title": "قابلیت جدید ChatGPT: با دستور متنی موسیقی و افکت صوتی بسازید [تماشا کنید]",
-      "source": "دیجیاتو AI",
-      "attempted_at": "2026-12-24T11:32:20.449614+03:30"
-    }
+    "pending": null
   }
 }
