@@ -527,6 +527,12 @@
         "message_id": 1510
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-25-s1",
+      "url": "https://digiato.com/app/openai-to-end-intel-mac-support-for-chatgpt-and-codex",
+      "title": "اوپن‌ای‌آی پشتیبانی از ChatGPT و Codex در مک‌های اینتل را از ۲۵ دی متوقف می‌کند",
+      "source": "دیجیاتو AI",
+      "attempted_at": "2026-12-25T10:46:56.970919+03:30"
+    }
   }
 }
