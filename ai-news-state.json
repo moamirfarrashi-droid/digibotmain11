@@ -535,6 +535,12 @@
         "message_id": 1514
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2026-12-25-s2",
+      "url": "https://digiato.com/artificial-intelligence/pope-leo-christmas-message-ai-global-wars",
+      "title": "پاپ لئو: جهان باید در برابر خطرات هوش مصنوعی و رنج انسان‌ها بیدار شود",
+      "source": "دیجیاتو AI",
+      "attempted_at": "2026-12-25T18:22:02.517959+03:30"
+    }
   }
 }
