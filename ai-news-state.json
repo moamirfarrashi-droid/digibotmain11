@@ -541,14 +541,16 @@
         "source": "دیجیاتو AI",
         "attempted_at": "2026-12-25T18:22:02.517959+03:30",
         "message_id": 1515
+      },
+      {
+        "key": "2026-12-26-s1",
+        "url": "https://digiato.com/articles/stanford-researcher-warns-claude-removing-scientific-training-data",
+        "title": "پژوهشگر استنفورد: Claude مخفیانه داده‌های علمی پروژه را به‌دلیل نگرانی‌های ایمنی حذف کرد",
+        "source": "دیجیاتو AI",
+        "attempted_at": "2026-12-26T15:29:09.761023+03:30",
+        "message_id": 1521
       }
     ],
-    "pending": {
-      "key": "2026-12-26-s1",
-      "url": "https://digiato.com/articles/stanford-researcher-warns-claude-removing-scientific-training-data",
-      "title": "پژوهشگر استنفورد: Claude مخفیانه داده‌های علمی پروژه را به‌دلیل نگرانی‌های ایمنی حذف کرد",
-      "source": "دیجیاتو AI",
-      "attempted_at": "2026-12-26T15:29:09.761023+03:30"
-    }
+    "pending": null
   }
 }
