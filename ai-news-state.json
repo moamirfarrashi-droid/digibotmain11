@@ -557,14 +557,16 @@
         "source": "دیجیاتو AI",
         "attempted_at": "2026-12-27T17:19:26.365954+03:30",
         "message_id": 1523
+      },
+      {
+        "key": "2026-12-27-s2",
+        "url": "https://digiato.com/security/north-korean-facestealer-crypto-hacks-ai",
+        "title": "عملیات FaceStealer کره شمالی؛ هکرها با هوش مصنوعی رایانه کارکنان بایننس را هک کردند",
+        "source": "دیجیاتو فناوری",
+        "attempted_at": "2026-12-27T17:19:34.155445+03:30",
+        "message_id": 1524
       }
     ],
-    "pending": {
-      "key": "2026-12-27-s2",
-      "url": "https://digiato.com/security/north-korean-facestealer-crypto-hacks-ai",
-      "title": "عملیات FaceStealer کره شمالی؛ هکرها با هوش مصنوعی رایانه کارکنان بایننس را هک کردند",
-      "source": "دیجیاتو فناوری",
-      "attempted_at": "2026-12-27T17:19:34.155445+03:30"
-    }
+    "pending": null
   }
 }
