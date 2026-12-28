@@ -565,14 +565,16 @@
         "source": "دیجیاتو فناوری",
         "attempted_at": "2026-12-27T17:19:34.155445+03:30",
         "message_id": 1524
+      },
+      {
+        "key": "2026-12-28-s1",
+        "url": "https://digiato.com/growth-hacking/nvidia-frontier-ai-model-company-strategy",
+        "title": "برنامه جاه‌طلبانه جنسن هوانگ: انویدیا به شرکتی پیشرو در ساخت هوش مصنوعی تبدیل می‌شود",
+        "source": "دیجیاتو فناوری",
+        "attempted_at": "2026-12-28T13:29:55.082726+03:30",
+        "message_id": 1529
       }
     ],
-    "pending": {
-      "key": "2026-12-28-s1",
-      "url": "https://digiato.com/growth-hacking/nvidia-frontier-ai-model-company-strategy",
-      "title": "برنامه جاه‌طلبانه جنسن هوانگ: انویدیا به شرکتی پیشرو در ساخت هوش مصنوعی تبدیل می‌شود",
-      "source": "دیجیاتو فناوری",
-      "attempted_at": "2026-12-28T13:29:55.082726+03:30"
-    }
+    "pending": null
   }
 }
