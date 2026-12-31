@@ -597,14 +597,16 @@
         "source": "دیجیاتو فناوری",
         "attempted_at": "2026-12-30T16:11:25.367502+03:30",
         "message_id": 1532
+      },
+      {
+        "key": "2026-12-31-s1",
+        "url": "https://digiato.com/security/nsa-identifies-vulnerable-cryptographic-algorithms-ai",
+        "title": "آژانس امنیت ملی آمریکا الگوریتم‌های رمزنگاری آسیب‌پذیر در برابر هوش مصنوعی را معرفی کرد",
+        "source": "دیجیاتو فناوری",
+        "attempted_at": "2026-12-31T10:57:56.477074+03:30",
+        "message_id": 1533
       }
     ],
-    "pending": {
-      "key": "2026-12-31-s1",
-      "url": "https://digiato.com/security/nsa-identifies-vulnerable-cryptographic-algorithms-ai",
-      "title": "آژانس امنیت ملی آمریکا الگوریتم‌های رمزنگاری آسیب‌پذیر در برابر هوش مصنوعی را معرفی کرد",
-      "source": "دیجیاتو فناوری",
-      "attempted_at": "2026-12-31T10:57:56.477074+03:30"
-    }
+    "pending": null
   }
 }
