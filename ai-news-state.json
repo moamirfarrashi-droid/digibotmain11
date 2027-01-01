@@ -605,14 +605,16 @@
         "source": "دیجیاتو فناوری",
         "attempted_at": "2026-12-31T10:57:56.477074+03:30",
         "message_id": 1533
+      },
+      {
+        "key": "2027-01-01-s1",
+        "url": "https://hooshio.com/to-thrive-in-the-ai-era-companies-need-agent-managers/",
+        "title": "سازمان‌ها برای موفقیت در عصر هوش مصنوعی به «مدیر عامل‌های هوش مصنوعی» نیاز دارند",
+        "source": "هوشیو",
+        "attempted_at": "2027-01-01T13:08:26.257153+03:30",
+        "message_id": 1534
       }
     ],
-    "pending": {
-      "key": "2027-01-01-s1",
-      "url": "https://hooshio.com/to-thrive-in-the-ai-era-companies-need-agent-managers/",
-      "title": "سازمان‌ها برای موفقیت در عصر هوش مصنوعی به «مدیر عامل‌های هوش مصنوعی» نیاز دارند",
-      "source": "هوشیو",
-      "attempted_at": "2027-01-01T13:08:26.257153+03:30"
-    }
+    "pending": null
   }
 }
