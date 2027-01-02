@@ -615,6 +615,12 @@
         "message_id": 1534
       }
     ],
-    "pending": null
+    "pending": {
+      "key": "2027-01-02-s1",
+      "url": "https://digiato.com/artificial-intelligence/spacex-wont-limit-new-grok-model-in-rival-ai-research",
+      "title": "ایلان ماسک: گراک ۵ هیچ محدودیتی برای کمک به توسعه هوش مصنوعی رقبا ندارد",
+      "source": "دیجیاتو AI",
+      "attempted_at": "2027-01-02T13:36:37.165138+03:30"
+    }
   }
 }
